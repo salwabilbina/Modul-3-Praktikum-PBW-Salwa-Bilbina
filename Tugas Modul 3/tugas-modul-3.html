@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+a
+        header {
+            background: linear-gradient(135deg, #0d6efd, #0a58ca);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .card {
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .btn-custom:hover {
+            background-color: #0a58ca;
+            color: white;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">SB2801</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header>
+    <h1>SB2801</h1>
+    <p>Solusi Teknologi dan Digital Terpercaya untuk Bisnis Anda</p>
+</header>
+
+<section class="container my-5" id="about">
+    <h2 class="text-center mb-4">Informasi Perusahaan</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+            <thead class="table-primary">
+                <tr>
+                    <th>Data</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Nama Perusahaan</td>
+                    <td>SB2801</td>
+                </tr>
+                <tr>
+                    <td>Tahun Berdiri</td>
+                    <td>2026</td>
+                </tr>
+                <tr>
+                    <td>Jumlah Karyawan</td>
+                    <td>20 orang</td>
+                </tr>
+                <tr>
+                    <td>Lokasi Kantor</td>
+                    <td>Bontang, Kalimantan Timur</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="container my-5" id="services">
+    <h2 class="text-center mb-4">Produk & Layanan</h2>
+
+    <div class="row">
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="tgs3.3.jpg" class="card-img-top" alt="Web Development">
+
+                <div class="card-body">
+                    <h5 class="card-title">Web Development</h5>
+                    <p class="card-text">
+                        Pembuatan website profesional untuk perusahaan,
+                        sekolah, dan UMKM.
+                    </p>
+                    <a href="#" class="btn btn-primary btn-custom">
+                        Selengkapnyas
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="tgs3.1.jpg" class="card-img-top" alt="Digital Marketing">
+
+                <div class="card-body">
+                    <h5 class="card-title">Digital Marketing</h5>
+                    <p class="card-text">
+                        Membantu meningkatkan penjualan melalui strategi
+                        pemasaran digital modern.
+                    </p>
+                    <a href="#" class="btn btn-primary btn-custom">
+                        Selengkapnya
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="tgs3.2.jpg" class="card-img-top" alt="Konsultasi IT">
+
+                <div class="card-body">
+                    <h5 class="card-title">Konsultasi IT</h5>
+                    <p class="card-text">
+                        Memberikan solusi dan konsultasi teknologi sesuai
+                        kebutuhan bisnis Anda.
+                    </p>
+                    <a href="#" class="btn btn-primary btn-custom">
+                        Selengkapnya
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+    <p>&copy; 2025 PT Maju Bersama. All Rights Reserved.</p>
+    <p>Email: info@majubersama.com | Telp: 0812-3456-7890</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
